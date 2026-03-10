@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Library</OutputType>
+    <IsPackable>false</IsPackable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>1591</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <!-- Project is not a test project -->
+    <SonarQubeTestProject>false</SonarQubeTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="dist\**" />
+    <Content Remove="dist\**" />
+    <EmbeddedResource Remove="dist\**" />
+    <None Remove="dist\**" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AndrewEhloOrg.TestD.Core\AndrewEhloOrg.TestD.Core.csproj" />
+    <ProjectReference Include="..\AndrewEhloOrg.TestD.Data\AndrewEhloOrg.TestD.Data.csproj" />
+    <ProjectReference Include="..\AndrewEhloOrg.TestD.Data.MySql\AndrewEhloOrg.TestD.Data.MySql.csproj" />
+    <ProjectReference Include="..\AndrewEhloOrg.TestD.Data.PostgreSql\AndrewEhloOrg.TestD.Data.PostgreSql.csproj" />
+    <ProjectReference Include="..\AndrewEhloOrg.TestD.Data.SqlServer\AndrewEhloOrg.TestD.Data.SqlServer.csproj" />
+  </ItemGroup>
+</Project>

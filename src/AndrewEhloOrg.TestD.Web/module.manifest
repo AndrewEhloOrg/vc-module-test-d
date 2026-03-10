@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<module>
+  <id>AndrewEhloOrg.TestD</id>
+  <version>3.1000.0</version>
+  <version-tag></version-tag>
+
+  <platformVersion>3.1000.0</platformVersion>
+  <dependencies>
+    <!--<dependency id="VirtoCommerce.Core" version="3.1000.0" />-->
+  </dependencies>
+
+  <title>AndrewEhloOrg TestD</title>
+  <description>AndrewEhloOrg TestD</description>
+
+  <authors>
+    <author>AndrewEhloOrg</author>
+  </authors>
+  <owners>
+    <owner>AndrewEhloOrg</owner>
+  </owners>
+
+  <projectUrl>https://github.com/AndrewEhloOrg/vc-module-test-d</projectUrl>
+  <iconUrl>Modules/$(AndrewEhloOrg.TestD)/Content/logo.png</iconUrl>
+  <requireLicenseAcceptance>false</requireLicenseAcceptance>
+
+  <assemblyFile>AndrewEhloOrg.TestD.Web.dll</assemblyFile>
+  <moduleType>AndrewEhloOrg.TestD.Web.Module, AndrewEhloOrg.TestD.Web</moduleType>
+
+  <releaseNotes>First version.</releaseNotes>
+  <copyright>Copyright © 2026 AndrewEhloOrg. All rights reserved</copyright>
+  <tags>extension module</tags>
+  <useFullTypeNameInSwagger>false</useFullTypeNameInSwagger>
+</module>

@@ -1,0 +1,24 @@
+{
+  "TestD": {
+    "blades": {
+      "hello-world": {
+        "title": "Hello world blade"
+      }
+    }
+  },
+  "permissions": {
+    "test-d:access": "Open TestD menu",
+    "test-d:create": "Create TestD related data",
+    "test-d:read": "View TestD related data",
+    "test-d:update": "Update TestD related data",
+    "test-d:delete": "Delete TestD related data"
+  },
+  "settings": {
+    "TestD": {
+      "Enabled": {
+        "title": "TestD Enabled",
+        "description": "TestD Enabled setting"
+      }
+    }
+  }
+}
